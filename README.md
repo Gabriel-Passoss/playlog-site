@@ -1,6 +1,6 @@
 # playlog-site
 
-Páginas públicas do Playlog, servidas pelo GitHub Pages em https://gabriel-passoss.github.io/playlog-site/.
+Páginas públicas do Playlogd, servidas pelo GitHub Pages em https://gabriel-passoss.github.io/playlog-site/.
 
 | Caminho         | Página                                    |
 | --------------- | ----------------------------------------- |
